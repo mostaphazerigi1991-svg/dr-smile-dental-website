@@ -70,7 +70,7 @@ export const DENTAL_SERVICES: DentalService[] = [
     description:
       'تصميم رقمي ثلاثي الأبعاد للابتسامة (DSD) باستخدام قشور خزفية ألمانية فائقة الرقة دون برد مؤلم للأسنان.',
     duration: 'جلستان (5 أيام)',
-    priceFrom: 1200,
+    priceFrom: 80000,
     painFree: true,
     highlights: ['معاينة الابتسامة قبل التنفيذ', 'خزف E-max السويسري الأصلي', 'ضمان 10 سنوات على اللون'],
     image:
@@ -83,7 +83,7 @@ export const DENTAL_SERVICES: DentalService[] = [
     description:
       'جلسة تبييض آمنة وفعالة تمنحك تفتيحاً فورياً يصل إلى 8 درجات مع جل حماية ضد حساسية الأسنان.',
     duration: '45 دقيقة',
-    priceFrom: 650,
+    priceFrom: 43300,
     painFree: true,
     highlights: ['نتائج فورية من أول جلسة', 'حماية كاملة للثة والمينا', 'تلميع مجاني قبل التبييض'],
     image:
@@ -96,7 +96,7 @@ export const DENTAL_SERVICES: DentalService[] = [
     description:
       'تعويض الأسنان المفقودة بزراعات تيتانيوم سويسرية وألمانية باستخدام التوجيه الرقمي ثلاثي الأبعاد بدقة متناهية.',
     duration: '30 دقيقة للزرعة',
-    priceFrom: 3400,
+    priceFrom: 226700,
     painFree: true,
     highlights: ['زراعات Straumann السويسرية', 'تخطيط بالأشعة ثلاثية الأبعاد CBCT', 'تاج زيركون مطابق للون الطبيعي'],
     image:
@@ -109,7 +109,7 @@ export const DENTAL_SERVICES: DentalService[] = [
     description:
       'قوالب شفافة مخصصة وغير مرئية لتصحيح اصطفاف الأسنان براحة تامة وإمكانية إزالتها عند الأكل والتنظيف.',
     duration: '6 – 14 شهراً',
-    priceFrom: 8500,
+    priceFrom: 566700,
     painFree: true,
     highlights: ['مسح رقمي iTero بدون طبعات تقليدية', 'رؤية النتيجة النهائية بالمحاكاة', 'متابعة شهرية مرنة'],
     image:
@@ -122,7 +122,7 @@ export const DENTAL_SERVICES: DentalService[] = [
     description:
       'علاج دقيق لقنوات الجذور في جلسة واحدة باستخدام الميكروسكوب الطبي وأجهزة قياس الطول الإلكترونية.',
     duration: '60 دقيقة',
-    priceFrom: 750,
+    priceFrom: 50000,
     painFree: true,
     highlights: ['تخدير موضعي إلكتروني لطيف', 'حشوات تجميلية مطابقة للسن', 'نسبة نجاح تتجاوز 98%'],
     image:
@@ -135,7 +135,7 @@ export const DENTAL_SERVICES: DentalService[] = [
     description:
       'تنظيف عميق ومريح بتقنية الإيرفلو السويسرية لإزالة التصبغات والجير وحماية اللثة من الالتهابات.',
     duration: '35 دقيقة',
-    priceFrom: 250,
+    priceFrom: 16700,
     painFree: true,
     highlights: ['إزالة تصبغات القهوة والشاي بلطف', 'فحص شامل للأسنان واللثة', 'جلسة فلورايد وقائية'],
     image:
@@ -148,7 +148,7 @@ export const ESTIMATOR_TREATMENTS: EstimatorTreatment[] = [
     id: 'est-cleaning',
     title: 'تنظيف وتلميع AirFlow + فحص شامل',
     subtitle: 'جلسة وقائية شاملة مع أشعة بانوراما',
-    unitPrice: 250,
+    unitPrice: 16700,
     unitLabel: 'جلسة',
     countable: false,
     maxCount: 1,
@@ -159,7 +159,7 @@ export const ESTIMATOR_TREATMENTS: EstimatorTreatment[] = [
     id: 'est-whitening',
     title: 'تبييض بالليزر Zoom 4',
     subtitle: 'تفتيح فوري مع جل ضد الحساسية',
-    unitPrice: 650,
+    unitPrice: 43300,
     unitLabel: 'جلسة',
     countable: false,
     maxCount: 1,
@@ -170,7 +170,7 @@ export const ESTIMATOR_TREATMENTS: EstimatorTreatment[] = [
     id: 'est-veneer',
     title: 'عدسات فينير خزفية E-max',
     subtitle: 'سعر السن الواحد (يُوصى بـ 6 إلى 16 سناً)',
-    unitPrice: 1200,
+    unitPrice: 80000,
     unitLabel: 'سن',
     countable: true,
     maxCount: 16,
@@ -181,7 +181,7 @@ export const ESTIMATOR_TREATMENTS: EstimatorTreatment[] = [
     id: 'est-implant',
     title: 'زراعة سن سويسرية مع التاج',
     subtitle: 'شامل الزرعة والدعامة وتاج الزيركون',
-    unitPrice: 3400,
+    unitPrice: 226700,
     unitLabel: 'زرعة',
     countable: true,
     maxCount: 6,
@@ -192,7 +192,7 @@ export const ESTIMATOR_TREATMENTS: EstimatorTreatment[] = [
     id: 'est-aligners',
     title: 'تقويم شفاف Invisalign',
     subtitle: 'خطة كاملة للفكين مع المتابعة',
-    unitPrice: 8500,
+    unitPrice: 566700,
     unitLabel: 'خطة',
     countable: false,
     maxCount: 1,
@@ -203,7 +203,7 @@ export const ESTIMATOR_TREATMENTS: EstimatorTreatment[] = [
     id: 'est-root',
     title: 'علاج عصب وحشوة تجميلية',
     subtitle: 'بالميكروسكوب الطبي في جلسة واحدة',
-    unitPrice: 750,
+    unitPrice: 50000,
     unitLabel: 'سن',
     countable: true,
     maxCount: 4,
