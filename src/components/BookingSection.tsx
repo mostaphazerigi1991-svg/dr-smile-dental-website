@@ -37,8 +37,8 @@ export default function BookingSection({
   const upcomingDays = useMemo(() => {
     const days: { value: string; dayName: string; dateLabel: string }[] = [];
     const today = new Date();
-    const dayFormatter = new Intl.DateTimeFormat('ar-SA', { weekday: 'short' });
-    const dateFormatter = new Intl.DateTimeFormat('ar-SA', { day: 'numeric', month: 'short' });
+    const dayFormatter = new Intl.DateTimeFormat('ar-SA-u-nu-latn', { weekday: 'short' });
+    const dateFormatter = new Intl.DateTimeFormat('ar-SA-u-nu-latn', { day: 'numeric', month: 'short' });
 
     for (let i = 0; i < 5; i++) {
       const d = new Date(today);
