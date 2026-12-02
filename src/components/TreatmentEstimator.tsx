@@ -56,7 +56,7 @@ export default function TreatmentEstimator({ onApplyPlanToBooking }: TreatmentEs
   const handleBookPlan = () => {
     const summary =
       chosenItems.length > 0
-        ? `خطة علاجية مخصصة: ${chosenItems.join(' + ')} (التكلفة التقديرية: ${totalCost.toLocaleString('ar-SA-u-nu-latn')} ر.س)`
+        ? `خطة علاجية مخصصة: ${chosenItems.join(' + ')} (التكلفة التقديرية: ${totalCost.toLocaleString('ar-SA-u-nu-latn')} دج / حوالي ${Math.round(totalCost / 250).toLocaleString('en-US')} $)`
         : 'كشف واستشارة شاملة للأسنان';
     onApplyPlanToBooking(summary);
   };
@@ -141,11 +141,11 @@ export default function TreatmentEstimator({ onApplyPlanToBooking }: TreatmentEs
 
                     <div className="text-left">
                       <div className="font-display text-base font-extrabold text-teal-800">
-                        {(item.unitPrice * (isSelected ? qty : 1)).toLocaleString('ar-SA-u-nu-latn')} ر.س
+                        {(item.unitPrice * (isSelected ? qty : 1)).toLocaleString('ar-SA-u-nu-latn')} دج
                       </div>
                       {item.countable && (
                         <div className="text-[11px] text-slate-400">
-                          {item.unitPrice.toLocaleString('ar-SA-u-nu-latn')} ر.س / {item.unitLabel}
+                          {item.unitPrice.toLocaleString('ar-SA-u-nu-latn')} دج / {item.unitLabel}
                         </div>
                       )}
                     </div>
@@ -200,14 +200,15 @@ export default function TreatmentEstimator({ onApplyPlanToBooking }: TreatmentEs
                   <span className="text-xs text-slate-300">التكلفة التقديرية الإجمالية</span>
                   <span className="font-display text-3xl font-extrabold text-teal-300">
                     {totalCost.toLocaleString('ar-SA-u-nu-latn')}{' '}
-                    <span className="text-sm font-semibold text-white">ر.س</span>
+                    <span className="text-sm font-semibold text-white">دج</span>
+                    <span className="block text-sm font-semibold text-teal-100">حوالي {Math.round(totalCost / 250).toLocaleString('en-US')} $</span>
                   </span>
                 </div>
 
                 <div className="flex items-center justify-between border-t border-white/10 pt-3 text-xs">
                   <span className="text-slate-300">تقسيط تابي / تمارا (4 دفعات 0%)</span>
                   <span className="font-bold text-amber-300">
-                    {monthlyInstallment.toLocaleString('ar-SA-u-nu-latn')} ر.س / شهرياً
+                    {monthlyInstallment.toLocaleString('ar-SA-u-nu-latn')} دج / شهرياً (حوالي {Math.round(monthlyInstallment / 250).toLocaleString('en-US')} $)
                   </span>
                 </div>
 
