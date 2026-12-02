@@ -104,7 +104,7 @@ export default function Services({ onSelectService }: ServicesProps) {
                       <span>{service.duration}</span>
                     </div>
                     <div className="mt-0.5 text-sm font-extrabold text-teal-800">
-                      تبدأ من {service.priceFrom.toLocaleString('ar-SA')} ر.س
+                      تبدأ من {service.priceFrom.toLocaleString('ar-SA-u-nu-latn')} ر.س
                     </div>
                   </div>
 
